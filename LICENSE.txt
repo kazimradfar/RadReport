@@ -1,0 +1,4 @@
+RadReport
+Copyright (C) 2026 Kazim Radfar. All rights reserved.
+
+Third-party components are listed in THIRD_PARTY_LICENSES.md with their licenses.

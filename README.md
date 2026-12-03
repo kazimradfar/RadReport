@@ -1,0 +1,84 @@
+# RadReport
+
+**Report radiology studies that arrive by email: from images to a signed PDF back at the clinic.**
+
+RadReport is a Windows program for radiologists who receive studies by email (DICOM, JPEG, PNG, ZIP, RAR,
+7-Zip) and today write their reports in Word. It collects the studies, keeps a worklist of what still needs a
+report, shows the images beside the report, fills in complete templates, signs and stamps the report as a PDF,
+and helps send it back to the clinic, with or without connecting your email.
+
+Everything stays on your own computer.
+
+## ⬇ Download
+
+**[Download the newest version](https://github.com/kazimradfar/RadReport/releases/latest)**: under
+**Assets**, click `RadReport_Setup_v….exe`. Windows 10 and 11 (64-bit). No administrator password needed.
+
+**Free for 30 days**, with every feature. Then $5 a month, billed once a year ($60), or $100 once for a
+lifetime licence on one computer.
+
+![The worklist](docs/images/worklist.png)
+
+## What it does
+
+- **Receives studies** from your Downloads folder (no email connection needed), straight from your mailbox
+  (Gmail, Google Workspace, Yahoo, iCloud and others, with an app password), or from a folder. DICOM, pictures
+  and archives (ZIP, RAR, 7-Zip, archives inside archives) are recognised by their content.
+- **Clinics**: each clinic gets a name, a colour and its email addresses. The worklist shows where each study
+  came from, filters by clinic, and sending back becomes one tap. A red warning appears before a report goes to
+  the wrong clinic.
+- **Image viewer**: window/level, pan, zoom, measure; axial, coronal and sagittal views for CT and MRI;
+  right-click to enlarge a view; a slice bar and ▶ play for long series.
+- **Reports**: 16 complete "Normal – …" templates (change only what is abnormal), your own templates and phrase
+  shortcuts, right-to-left text, PDF preview.
+- **Safety checks before signing**: patient on the report = patient in the images, left/right words against the
+  images, empty sections, possible duplicates. A signed report is locked; corrections are dated addenda.
+- **Sending back**: with a connected email, as a reply in the clinic's own email thread after a final check of
+  patient, clinic and attachment. Without email: RadReport opens the clinic's email in your browser, you press
+  Reply and drag in the report.
+- **Looks like Windows** (light or dark, like the taskbar), or White, Navy, Graphite, Teal, Forest, Plum; larger
+  text on request.
+
+![A study: images and report side by side](docs/images/study.png)
+
+## Installing
+
+1. [Download](https://github.com/kazimradfar/RadReport/releases/latest) `RadReport_Setup_v….exe`.
+2. Double-click it.
+3. **"Windows protected your PC"?** RadReport is made by one independent developer and does not (yet) carry a
+   paid commercial code signature, so Windows shows a blue warning the first time. It is expected and needs two
+   clicks, once: **More info**, then **Run anyway**.
+
+   ![The two clicks past the Windows warning (illustration)](docs/images/install_warning.png)
+
+4. Press **Next** a few times and **Install**. Start RadReport from the Start menu.
+
+Only download RadReport from this page (or a link the author sent you). Each version lists a SHA-256 checksum
+you can compare with the downloaded file: in PowerShell, `Get-FileHash RadReport_Setup_v….exe`.
+
+**Updating**: download the newer installer and run it. Your studies, reports, settings and licence stay.
+
+## User manual
+
+- [Read the manual online](docs/USER_MANUAL.md)
+- [Download the manual as a PDF](docs/RadReport_User_Manual.pdf)
+- Inside RadReport: **Help** in the left column.
+
+## Buying a licence and help
+
+- In RadReport: **Settings → Licence → Enter licence key…**. Under **Buy a licence**, RadReport writes the
+  request for you (with your computer's code) and opens it in your email or WhatsApp.
+- Email: **Kazim.radfar7@gmail.com**
+- WhatsApp: **@KRadfar** ([wa.me/KRadfar](https://wa.me/KRadfar))
+- Pay online, or in person to someone the author introduces. Your licence key arrives by email or WhatsApp;
+  paste it under **Settings → Licence → Enter licence key…**.
+
+## Privacy
+
+RadReport has no server and sends nothing to its author. Studies, reports and settings stay on your computer;
+reports go only where you send them.
+
+---
+
+Copyright © 2026 Kazim Radfar. All rights reserved. RadReport is commercial software; the source code is not
+public. Third-party components and their licences: [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
