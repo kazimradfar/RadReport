@@ -51,7 +51,8 @@ lifetime licence on one computer.
 
    ![The two clicks past the Windows warning (illustration)](docs/images/install_warning.png)
 
-4. Press **Next** a few times and **Install**. Start RadReport from the Start menu.
+4. Read the licence agreement, choose **I accept the agreement**, then press **Next** a few times and
+   **Install**. Start RadReport from the Start menu.
 
 Only download RadReport from this page (or a link the author sent you). Each version lists a SHA-256 checksum
 you can compare with the downloaded file: in PowerShell, `Get-FileHash RadReport_Setup_v….exe`.
@@ -73,6 +74,12 @@ you can compare with the downloaded file: in PowerShell, `Get-FileHash RadReport
 - Pay online, or in person to someone the author introduces. Your licence key arrives by email or WhatsApp;
   paste it under **Settings → Licence → Enter licence key…**.
 
+## Important
+
+RadReport is a reporting tool, not a certified medical device, and it does not make diagnoses. The
+radiologist is responsible for every report signed and sent with it. Please read the
+[licence agreement and medical disclaimer](LICENSE.txt) before you install.
+
 ## Privacy
 
 RadReport has no server and sends nothing to its author. Studies, reports and settings stay on your computer;
@@ -81,4 +88,4 @@ reports go only where you send them.
 ---
 
 Copyright © 2026 Kazim Radfar. All rights reserved. RadReport is commercial software; the source code is not
-public. Third-party components and their licences: [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
+public. [Licence agreement and medical disclaimer](LICENSE.txt). Third-party components and their licences: [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).

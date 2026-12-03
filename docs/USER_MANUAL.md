@@ -42,7 +42,8 @@ Everything stays on your own computer. Nothing is uploaded anywhere.
 
 ![The two clicks past the Windows warning (illustration)](images/install_warning.png)
 
-4. The installer opens. Press **Next** a few times and **Install**. No administrator password is needed;
+4. The installer opens and first shows the **licence agreement**: read it, choose **I accept the agreement**
+   and press **Next**. Press **Next** a few times more and **Install**. No administrator password is needed;
    RadReport installs for your own Windows account. Tick **Create a desktop icon** if you like.
 5. Start RadReport from the Start menu or the desktop icon. The welcome window appears (chapter 2).
 
@@ -78,7 +79,15 @@ That is the whole daily routine: **open → template → sign → send**, then *
 
 ## 2. The first start
 
-The welcome window takes about two minutes.
+First, RadReport shows the **licence agreement and medical disclaimer** once, with its most important
+points at the top. Tick **I have read and accept the licence agreement** and press **Accept** (Decline closes
+RadReport). You can read it again any time: **Settings → Licence → About RadReport → Licence agreement**.
+
+In short: RadReport is a reporting tool, not a certified medical device, and it does not diagnose. You are
+responsible for every report you sign and send. Patient data stays on your computer, and backing it up is up
+to you.
+
+Then the welcome window opens. It takes about two minutes.
 
 1. **Welcome**: the prices are shown here. Every feature is free for 30 days.
 2. **Your profile**: your name, specialty, licence or registration number and practice name. Name and
