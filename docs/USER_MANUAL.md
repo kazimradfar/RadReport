@@ -37,6 +37,7 @@ Everything stays on your own computer. Nothing is uploaded anywhere.
 | | Minimum | Recommended |
 |---|---|---|
 | Windows | Windows 10, 64-bit | Windows 10 or 11, 64-bit |
+| or Mac | macOS 13 Ventura, 8 GB | macOS 14 or newer, Apple M1 or later |
 | Processor | any 64-bit dual-core (for example Intel Core i3) | 4 cores or more (Intel Core i5/i7, AMD Ryzen 5/7) |
 | Memory (RAM) | 4 GB | 8 GB, or 16 GB for the fastest opening of large CT/MRI studies |
 | Disk space | 1 GB for RadReport, plus room for the studies you receive | 10 GB free (studies, signed reports, and up to 4 GB of prepared studies) |
@@ -62,6 +63,30 @@ other large programs) for the fastest work: see chapter 7.
    and press **Next**. Press **Next** a few times more and **Install**. No administrator password is needed;
    RadReport installs for your own Windows account. Tick **Create a desktop icon** if you like.
 5. Start RadReport from the Start menu or the desktop icon. The welcome window appears (chapter 2).
+
+### Installing on a Mac
+
+1. **Which download?** Apple menu  → **About This Mac**. If it says **Chip: Apple M1, M2, M3 or M4**, download
+   `RadReport_v…_Mac_AppleSilicon.dmg`. If it says **Processor: Intel**, download `RadReport_v…_Mac_Intel.dmg`.
+2. **Double-click** the downloaded file and **drag RadReport onto the Applications folder** in the window that opens.
+3. **Open RadReport** from Applications (or Launchpad). The Mac says it cannot check RadReport and does not open
+   it. This is normal: RadReport is not (yet) registered with Apple. Press **Done** (not "Move to Bin").
+4. Open **System Settings → Privacy & Security**, scroll down to **Security**, and press **Open Anyway** next to
+   "RadReport was blocked". Press **Open Anyway** again and type your Mac password.
+   **You do this once**; after that RadReport opens like any other app. A newer version downloaded later asks once
+   more.
+5. When RadReport first looks at your Downloads folder, the Mac asks whether RadReport may access files in your
+   Downloads folder: press **Allow**. Without it, downloaded studies cannot appear by themselves.
+
+On a Mac, use the **⌘ (Command)** key wherever this manual says **Ctrl** (⌘N next study, ⌘S sign, …).
+On a MacBook keyboard, hold **fn** for the F keys (fn+F7 check, fn+F5 check email). Where this manual says
+**right-click**, click with **two fingers** on the trackpad, or hold **Control** and click.
+
+**Updating on a Mac**: open the newer `.dmg`, drag RadReport onto Applications and choose **Replace**. The Mac asks
+**Open Anyway** once more for the new version. Your studies, reports, settings and licence stay.
+**Removing** RadReport from a Mac: drag it from Applications to the Bin (your data stays in Application Support).
+RadReport keeps its data in *your home folder → Library → Application Support → RadReport*.
+
 
 **Only download RadReport from the official download page**, github.com/kazimradfar/RadReport
 (or a link the author sent you). Each version on
@@ -141,7 +166,7 @@ Then the welcome window opens. It takes about two minutes.
   to practise on, any time), **Settings**, **Help** (this manual), **Contact us** (the author helps) and **About**. The left column hides while a study is open, so the images have more room.
 - **Top bar**: your name and the **trial / licence** button (click it to buy or enter a licence key).
 - **The window title** shows the patient of the open study, so you always see whose study you are reporting.
-- **Colours**: by default RadReport looks like Windows (light or dark, like your taskbar). You can choose
+- **Colours**: by default RadReport looks like Windows (light or dark, like your taskbar; on a Mac, like the Mac). You can choose
   other colours in **Settings → Report design → App colours**. The image area is always dark, for reading.
 
 ---
@@ -213,7 +238,7 @@ Hover over the clinic in the worklist to see "Recognised from the images".
 Choose **Take studies from Downloads** in **Settings → Receiving studies** (or on the first start).
 
 - Keep using your email as today. When you **download** a study (ZIP, RAR, 7-Zip, DICOM, pictures or a
-  folder), it appears in the worklist by itself, with a Windows notification.
+  folder), it appears in the worklist by itself, with a notification.
 - RadReport only looks at downloads made **after** you turned this on, and only at files that can be
   studies. Your own documents, photos and installers are left alone.
 - A download with **DICOM** images is added at once.
@@ -235,7 +260,7 @@ to work. **Need help setting it up? The author is happy to help: Contact us** in
    Yahoo, iCloud, Zoho, Yandex, AOL, GMX, Mail.ru and many others).
 2. Follow the short steps shown for your provider to create an **app password**. For Gmail: open the
    app password page, type "RadReport", press Create and copy the 16-letter password. Your normal password
-   is never used. The app password is kept in the Windows Credential Manager, never in RadReport's files.
+   is never used. The app password is kept in the Windows Credential Manager (on a Mac: the Keychain), never in RadReport's files.
 3. Press **Connect**. RadReport checks receiving and sending, then saves. If something is wrong, it says
    what, in plain words.
 
@@ -467,7 +492,7 @@ Click **Settings** in the left column. Each page shows how things are now, with 
 - **Report design**: how the report PDF looks (**Modern**, **Classic** or **Compact**, and a colour), paper size
   and text direction. Signed reports keep the design they were signed with.
   - **How RadReport looks**: **App font** (Inter or Windows), **Text size** (Normal, Large, Larger), and
-    **App colours**: **Windows** (like your taskbar, the default), **White**, **Navy**, **Graphite**, **Teal**,
+    **App colours**: **Windows** (like your taskbar, the default; called **Mac** on a Mac), **White**, **Navy**, **Graphite**, **Teal**,
     **Forest** or **Plum**. Changes apply at once.
   - **Templates** and **Phrase shortcuts**.
 - **Receiving studies**: Downloads, email or folder; where you read your email; files that were not imported;
@@ -504,7 +529,8 @@ studies and view, open and send signed reports; writing and signing new reports 
 
 ## 14. Your data and backups
 
-Everything stays on your computer, in `%APPDATA%\RadReport`:
+Everything stays on your computer, in `%APPDATA%\RadReport` (on a Mac: your home folder → Library →
+Application Support → RadReport):
 
 - `radreport.db`: worklist, reports and history
 - `store\`: received images (read-only)
@@ -518,6 +544,8 @@ Everything stays on your computer, in `%APPDATA%\RadReport`:
 ---
 
 ## 15. Keyboard shortcuts
+
+On a Mac, press **⌘ (Command)** instead of **Ctrl**; on a MacBook, hold **fn** for the F keys.
 
 | Key | Action |
 |---|---|

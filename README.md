@@ -12,7 +12,8 @@ Everything stays on your own computer.
 ## ⬇ Download
 
 **[Download the newest version](https://github.com/kazimradfar/RadReport/releases/latest)**: under
-**Assets**, click `RadReport_Setup_v….exe`. Windows 10 and 11 (64-bit). No administrator password needed.
+**Assets**, click `RadReport_Setup_v….exe` for Windows 10 and 11 (64-bit; no administrator password needed),
+or the `…_Mac_AppleSilicon.dmg` / `…_Mac_Intel.dmg` for a Mac (macOS 13 or newer).
 
 **Free for 30 days**, with every feature. Then $5 a month, billed once a year ($60), or $100 once for a
 lifetime licence on one computer.
@@ -53,6 +54,10 @@ lifetime licence on one computer.
 
 4. Read the licence agreement, choose **I accept the agreement**, then press **Next** a few times and
    **Install**. Start RadReport from the Start menu.
+
+**On a Mac**: open the `.dmg` and drag RadReport onto Applications. The first time, the Mac does not open it
+(RadReport is not registered with Apple yet): press **Done**, then **System Settings → Privacy & Security →
+Open Anyway**, again **Open Anyway**, and your Mac password. Once only. The manual (chapter 0) shows every step.
 
 Only download RadReport from this page (or a link the author sent you). Each version lists a SHA-256 checksum
 you can compare with the downloaded file: in PowerShell, `Get-FileHash RadReport_Setup_v….exe`.
