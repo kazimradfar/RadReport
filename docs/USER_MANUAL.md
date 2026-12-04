@@ -75,17 +75,25 @@ other large programs) for the fastest work: see chapter 7.
    "RadReport was blocked". Press **Open Anyway** again and type your Mac password.
    **You do this once**; after that RadReport opens like any other app. A newer version downloaded later asks once
    more.
+
+   **Why does the Mac ask this?** Apple only vouches for an app when its maker pays Apple a yearly fee and sends
+   every version to Apple for checking. RadReport is made by one independent developer and is not registered
+   with Apple yet, so the Mac cannot confirm who made it and leaves the choice to you. The message does not mean
+   anything wrong was found. RadReport works only on your computer and never uploads your studies or reports.
+   Download it only from the RadReport download page; each version lists a fingerprint (SHA-256) you can compare.
+
 5. When RadReport first looks at your Downloads folder, the Mac asks whether RadReport may access files in your
    Downloads folder: press **Allow**. Without it, downloaded studies cannot appear by themselves.
 
-On a Mac, use the **⌘ (Command)** key wherever this manual says **Ctrl** (⌘N next study, ⌘S sign, …).
-On a MacBook keyboard, hold **fn** for the F keys (fn+F7 check, fn+F5 check email). Where this manual says
-**right-click**, click with **two fingers** on the trackpad, or hold **Control** and click.
+**Using RadReport on a Mac**
 
-**Updating on a Mac**: open the newer `.dmg`, drag RadReport onto Applications and choose **Replace**. The Mac asks
-**Open Anyway** once more for the new version. Your studies, reports, settings and licence stay.
-**Removing** RadReport from a Mac: drag it from Applications to the Bin (your data stays in Application Support).
-RadReport keeps its data in *your home folder → Library → Application Support → RadReport*.
+- **Keys:** press **⌘ (Command)** wherever this manual says **Ctrl**: ⌘N next study, ⌘⇧S sign, ⌘P preview.
+  On a MacBook keyboard, hold **fn** for the F keys: fn+F7 check, fn+F5 check email.
+- **Right-click:** click with **two fingers** on the trackpad, or hold **Control** and click.
+- **Updating:** open the newer `.dmg`, drag RadReport onto Applications and choose **Replace**. The Mac asks
+  **Open Anyway** once more for the new version. Your studies, reports, settings and licence stay.
+- **Removing:** drag RadReport from Applications to the Bin. Your studies and reports stay on the Mac.
+- **Your data** is kept in your home folder → Library → Application Support → RadReport.
 
 
 **Only download RadReport from the official download page**, github.com/kazimradfar/RadReport

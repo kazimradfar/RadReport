@@ -58,6 +58,9 @@ lifetime licence on one computer.
 **On a Mac**: open the `.dmg` and drag RadReport onto Applications. The first time, the Mac does not open it
 (RadReport is not registered with Apple yet): press **Done**, then **System Settings → Privacy & Security →
 Open Anyway**, again **Open Anyway**, and your Mac password. Once only. The manual (chapter 0) shows every step.
+*Why?* Apple only vouches for apps whose maker pays a yearly fee and sends each version to Apple; RadReport, made
+by one independent developer, is not registered yet. The message does not mean anything wrong was found, and
+RadReport never uploads your studies or reports.
 
 Only download RadReport from this page (or a link the author sent you). Each version lists a SHA-256 checksum
 you can compare with the downloaded file: in PowerShell, `Get-FileHash RadReport_Setup_v….exe`.
