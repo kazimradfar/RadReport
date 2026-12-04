@@ -83,7 +83,22 @@ radiologist is responsible for every report signed and sent with it. Please read
 ## Privacy
 
 RadReport has no server and sends nothing to its author. Studies, reports and settings stay on your computer;
-reports go only where you send them.
+reports go only where you send them. The two sample studies (a chest CT and a brain MRI) come with
+the installer and are added only when you ask for them.
+
+## Sample studies
+
+To try RadReport at once, the welcome window and the empty worklist offer two sample studies. They are real,
+anonymised research scans from public collections, renamed SAMPLE; please do not try to identify the people who
+took part:
+
+- Chest CT: The Cancer Imaging Archive, LIDC-IDRI collection, licensed
+  [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Armato SG III et al., doi:10.7937/K9/TCIA.2015.LO9QL9SX;
+  Clark K et al., J Digit Imaging 2013, doi:10.1007/s10278-013-9622-7.
+- Brain MRI: OpenNeuro, NIMH Healthy Research Volunteer Dataset (ds005752), [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+  Nugent AC et al., Sci Data 2022, doi:10.1038/s41597-022-01623-9.
+
+The full credits and the changes made are in `CREDITS.txt` inside the package.
 
 ---
 

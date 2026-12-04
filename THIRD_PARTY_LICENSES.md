@@ -28,6 +28,19 @@ The original OFL 1.1 license is included alongside the font.
   font (`SourceSerif4[opsz,wght].ttf`) as a static SemiBold instance (wght 600, opsz 20) with fontTools,
   named "Source Serif 4 SemiBold". Used for big headings only.
 
+## Sample studies (added only when the doctor asks)
+
+Included in the Windows program as `samples/RadReport_samples_v1.zip` (also on the download page). Not part of
+RadReport's own code.
+
+- Chest CT from The Cancer Imaging Archive (TCIA), LIDC-IDRI collection. Licence: Creative Commons Attribution
+  3.0 (CC BY 3.0). Armato SG III et al. (2015), doi:10.7937/K9/TCIA.2015.LO9QL9SX; Clark K et al. (2013), The
+  Cancer Imaging Archive, J Digit Imaging 26:1045-1057. Changes: identity replaced by SAMPLE, new UIDs, only
+  technical fields kept, compressed losslessly (JPEG 2000).
+- Brain MRI from OpenNeuro, NIMH Healthy Research Volunteer Dataset, ds005752 v2.1.0
+  (doi:10.18112/openneuro.ds005752.v2.1.0). Licence: CC0. Nugent AC et al. (2022), Sci Data 9:518,
+  doi:10.1038/s41597-022-01623-9. Changes: 3D T2 volume converted to 2 mm axial DICOM slices named SAMPLE.
+
 ## Python packages included in the Windows program
 
 | Package | License |

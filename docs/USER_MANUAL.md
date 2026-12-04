@@ -26,10 +26,26 @@ Everything stays on your own computer. Nothing is uploaded anywhere.
 14. Your data and backups
 15. Keyboard shortcuts
 16. Questions and answers
+17. Contact us
 
 ---
 
 ## 0. Installing RadReport
+
+### What your computer needs
+
+| | Minimum | Recommended |
+|---|---|---|
+| Windows | Windows 10, 64-bit | Windows 10 or 11, 64-bit |
+| Processor | any 64-bit dual-core (for example Intel Core i3) | 4 cores or more (Intel Core i5/i7, AMD Ryzen 5/7) |
+| Memory (RAM) | 4 GB | 8 GB, or 16 GB for the fastest opening of large CT/MRI studies |
+| Disk space | 1 GB for RadReport, plus room for the studies you receive | 10 GB free (studies, signed reports, and up to 4 GB of prepared studies) |
+| Screen | 1280 × 720 | 1920 × 1080 |
+| Internet | only to receive by email and to send reports | |
+
+RadReport adapts itself to the computer: the more processor cores and free memory, the faster large studies
+open. On a computer with **4 or 8 GB of memory**, close the programs you are not using (extra browser tabs,
+other large programs) for the fastest work: see chapter 7.
 
 1. **Download** `RadReport_Setup_v….exe` from the RadReport download page,
    **https://github.com/kazimradfar/RadReport/releases/latest** (always the newest version).
@@ -75,6 +91,12 @@ they are.
 
 That is the whole daily routine: **open → template → sign → send**, then **Ctrl+N** for the next study.
 
+**Want to try it first?** Leave **Add two sample studies** ticked at the end of the welcome window, or press
+**Try RadReport with two sample studies** on the empty worklist. A chest CT and a brain MRI, which come with
+RadReport (no internet needed), arrive in the worklist with a grey **Sample** label: open one, write a practice report, sign it, look at the PDF. When
+you are done, right-click → **Remove from worklist…**. They stay available: click **Sample studies** in the left column
+(or the button at the top of **Help**) and choose **Chest CT** or **Brain MRI**: it opens at once, whenever you want.
+
 ---
 
 ## 2. The first start
@@ -91,17 +113,23 @@ Then the welcome window opens. It takes about two minutes.
 
 1. **Welcome**: the prices are shown here. Every feature is free for 30 days.
 2. **Your profile**: your name, specialty, licence or registration number and practice name. Name and
-   licence number are needed before you can sign. You can add your **signature** and **stamp** now or
-   later (a scan or phone photo; a PNG with a transparent background looks best).
+   licence number are needed before you can sign. A **signature** picture is optional: add it now or later
+   (a scan or phone photo; a PNG with a transparent background looks best). For the **stamp**, RadReport
+   makes one for you from your name, specialty and registration number, unless you add a picture of your
+   own (chapter 12).
 3. **How studies reach you**: three choices. You can change this later in **Settings → Receiving studies**.
 
 ![How studies reach you](images/first_start.png)
 
 | Choice | Best for | What you do |
 |---|---|---|
-| **From my Downloads folder** (recommended) | Doctors who do not want to connect their email | Keep using Gmail as today. Download the study; it appears in RadReport by itself. |
-| **Connect my email** | Fully automatic work | Create an *app password* once. RadReport fetches new studies and sends reports back for you. |
+| **From my Downloads folder** (no email setup needed) | Doctors who do not want to connect their email | Keep using Gmail as today. Download the study; it appears in RadReport by itself. |
+| **Connect my email** (best option: fully automatic) | Everyone who can: studies arrive and reports go back by themselves | Create an *app password* once. RadReport fetches new studies and sends reports back for you. |
 | **From a separate folder** | Shared computers, special setups | Save attachments into *Documents\RadReport Inbox* yourself. |
+
+4. **Ready**: a short summary of the daily routine. The tick box **Add two sample studies to try RadReport now**
+   (on by default) adds a chest CT and a brain MRI, which come with RadReport, as soon as the main window opens,
+   so you can try everything at once. Untick it if you prefer to start with your own studies.
 
 ---
 
@@ -109,8 +137,8 @@ Then the welcome window opens. It takes about two minutes.
 
 ![The worklist](images/worklist.png)
 
-- **Left column**: **Worklist** (your studies), **Clinics**, **Templates**, **Settings**, **Help** (this
-  manual) and **About**. The left column hides while a study is open, so the images have more room.
+- **Left column**: **Worklist** (your studies), **Clinics**, **Templates**, **Sample studies** (a CT and an MRI
+  to practise on, any time), **Settings**, **Help** (this manual), **Contact us** (the author helps) and **About**. The left column hides while a study is open, so the images have more room.
 - **Top bar**: your name and the **trial / licence** button (click it to buy or enter a licence key).
 - **The window title** shows the patient of the open study, so you always see whose study you are reporting.
 - **Colours**: by default RadReport looks like Windows (light or dark, like your taskbar). You can choose
@@ -120,7 +148,8 @@ Then the welcome window opens. It takes about two minutes.
 
 ## 4. Clinics: the key to easy sending
 
-A **clinic** in RadReport is a name, a colour and the email address(es) that clinic sends studies from.
+A **clinic** in RadReport is a name, a colour, the email address(es) that clinic sends studies from, and the
+**name in its images** (the "Institution name" written into its DICOM files).
 Adding your clinics takes a minute each and pays off every day:
 
 - **The worklist shows the clinic's name and colour** instead of an email address, so you see at a
@@ -146,7 +175,9 @@ Adding your clinics takes a minute each and pays off every day:
 5. Type its **email addresses**, one per line:
    - a full address, such as `reception@sultaniradiology.example`, or
    - `@sultaniradiology.example` for **everyone** at that clinic.
-6. Press **Save clinic**.
+6. **Name in the images** (optional): the name the clinic's scanners write into the images, for example
+   `SULTANI RADIOLOGY`. You rarely type it yourself: RadReport fills it in (see below).
+7. Press **Save clinic**. A clinic needs an email address **or** a name in the images.
 
 Each address can belong to one clinic only. A full address wins over an `@clinic.com` entry, so you can
 put one person of a large hospital in a clinic of its own.
@@ -154,9 +185,24 @@ put one person of a large hospital in a clinic of its own.
 ### Faster: from the worklist
 
 - **Right-click a study → Name this clinic…** takes the sender's address for you. Type a name and save.
-- Studies that did **not** come by email (Downloads or a folder) have no sender address.
-  **Right-click → Set clinic** tells RadReport which clinic they belong to. The report then goes back to
-  the right clinic, and the wrong-clinic warning protects it too.
+- Studies that did **not** come by email (Downloads or a folder) have no sender, so the **From** column
+  says **Choose clinic…** in grey. **Click it** and pick the clinic (or right-click → **Set clinic**). The
+  clinic's name is then printed on the report, the report goes back to the right clinic, and the
+  wrong-clinic warning protects it too.
+
+### Downloaded studies find their clinic by themselves
+
+A downloaded file does not say who emailed it, but CT, MRI and X-ray images usually carry the name of the
+centre that made them. The **first time** you choose the clinic for a downloaded study, RadReport remembers that
+name (the status bar says so, and you see it under **Name in the images**). From then on, every downloaded
+study with that name gets the clinic **by itself**: its colour in the worklist and its name on the report.
+Hover over the clinic in the worklist to see "Recognised from the images".
+
+- Pictures (JPEG/PNG) carry no such name: choose their clinic with **Choose clinic…**.
+- A name belongs to one clinic only. If a study's images come from places that belong to different clinics,
+  RadReport does not guess: you choose.
+- Your own choice always comes first, then the email address. The name in the images is used only for
+  studies that did not come by email: in an email it says where the images were made, not who sent them.
 
 ---
 
@@ -172,12 +218,18 @@ Choose **Take studies from Downloads** in **Settings → Receiving studies** (or
   studies. Your own documents, photos and installers are left alone.
 - A download with **DICOM** images is added at once.
 - A download with **only pictures** (JPEG/PNG) could be your own photo, so it is not added by itself. A bar
-  above the worklist says so: press **Review**, then **Add to worklist** or **Not a study**.
+  above the worklist says so: press **Review**. If you know the clinic, choose it under **Clinic for the
+  studies you add**, then press **Add to worklist** or **Not a study** (select several rows to decide them
+  together). The window **closes by itself** when every download is decided.
+- Downloads have no sender: in the worklist, click **Choose clinic…** to say which clinic a study came from.
 - Nothing in Downloads is ever moved, renamed or deleted.
 
-### By connecting your email
+### By connecting your email (best option: fully automatic)
 
 **Settings → Receiving studies → Connect email…**
+
+Studies arrive by themselves and signed reports go back to the clinic with one click, so this is the fastest way
+to work. **Need help setting it up? The author is happy to help: Contact us** in the left column (chapter 17).
 
 1. Type your email address. RadReport finds the server settings itself (Gmail, Google Workspace,
    Yahoo, iCloud, Zoho, Yandex, AOL, GMX, Mail.ru and many others).
@@ -208,7 +260,8 @@ in with a password). Use the Downloads folder instead; it works with every email
   folder), or **does not end properly** (part of the file is missing: ask the clinic to send it again).
 - **Received files are never changed or deleted.** They are stored read-only.
 - **Possible duplicate**: if some or all images were received before, the study is marked and the warning says
-  which earlier study has the same images. Nothing is merged or deleted; you decide.
+  which earlier study has the same images. Nothing is merged or deleted by itself; you decide. To clear a
+  duplicate away: right-click → **Remove duplicate…** (chapter 6).
 - **Urgent**: words like "urgent" or "stat" in the email mark the study urgent. Add words in your language in
   **Settings → Receiving studies → Mailbox details (advanced)…**.
 - Files RadReport could not use are listed in **Settings → Receiving studies → Files that were not imported…**.
@@ -222,7 +275,20 @@ in with a password). Use the Downloads folder instead; it works with every email
 - Studies you have **not opened yet** are **bold** with a blue dot, like unread email.
 - **Status**: New, Draft, Signed, Sent. **Alerts**: urgent, possible duplicate, check warning.
 - **Double-click** (or **Enter**) opens a study. **Ctrl+N** opens the next study to report.
-- **Right-click** a study: name its clinic, set its clinic.
+- **From** shows the clinic (with its colour) or the email sender. For studies from Downloads or a folder it
+  says **Choose clinic…**: click it to pick the clinic.
+- **Right-click** a study: name its clinic, set its clinic, or remove it from the worklist.
+
+### Removing a study from the worklist
+
+A duplicate, a study sent to you by mistake, or one you will not report: **right-click → Remove from
+worklist…** (for a possible duplicate: **Remove duplicate…**) and confirm.
+
+- The study leaves the worklist, but **nothing is deleted**: its images and any draft are kept.
+- **Removed** (next to To report, Signed, Sent, All) lists the removed studies. **Right-click → Restore to
+  worklist** brings one back.
+- A **signed** report cannot be removed: it is a medical record. It already leaves *To report* once signed.
+- Every removal and restore is written in the audit log.
 
 ---
 
@@ -230,12 +296,23 @@ in with a password). Use the Downloads folder instead; it works with every email
 
 ![A study: images on the left, report on the right](images/study.png)
 
+**Opening is quick.** While a study waits in the worklist, RadReport prepares its images in the background, so a
+double-click opens even a 600-image CT in about a second. A study opened before it was prepared (for example right
+after it arrived) shows the patient and the report at once, with "Opening … images" in the image area while the
+images load: you can start writing straight away.
+
+**For the best speed on a computer with 4 or 8 GB of memory**, close the programs you are not using (extra
+browser tabs, other large programs). RadReport looks at the memory that is free: with more free memory it uses
+more processor cores to open large studies and prepares the waiting studies sooner. With 16 GB there is usually
+no need to close anything.
+
 **Tools** (top of the image area): **W/L** (brightness and contrast: drag left/right and up/down),
 **Pan**, **Zoom**, **Measure** (distance in mm) and **Reset**.
 
 **Moving through the slices**
 
-- **Mouse wheel** or **arrow keys**: next slice (wheel down) or previous slice (wheel up).
+- A CT or MRI opens at the **top** of the scan (the first slice), as in most PACS.
+- **Mouse wheel** or **arrow keys**: next slice, towards the feet (wheel down), or previous slice, towards the head (wheel up).
 - **Slice bar** under each image: drag it to move through hundreds of slices at once.
 - **▶ Play** under each image runs through the whole series and starts again; **Space** plays or pauses.
 
@@ -286,9 +363,20 @@ The report is on the right: **clinical information** (optional), **findings** an
   templates, `[[like this]]` marks something to fill in: signing waits until it is replaced.
 - **Phrase shortcuts**: type a short word and press Space or Tab to insert a whole sentence
   (**Settings → Report design → Phrase shortcuts…**).
-- **Right to left**: tick the box for Persian, Arabic or other right-to-left report text.
+- **Right to left**: tick the box for Persian, Arabic or other right-to-left report text. The lines then start at
+  the right, and the template list shows the Farsi templates first.
 - The draft **saves automatically** while you type.
 - **Preview** (**Ctrl+P**) shows the PDF inside RadReport, marked "DRAFT – NOT SIGNED".
+
+### Reports in Farsi
+
+- **16 Farsi templates** ("عادی – …"), the same normal reports as the English ones, in Iranian Farsi wording:
+  tick **Right to left** and choose one from the template list (Ctrl+T), for example **عادی – سونوگرافی شکم**.
+- **The whole PDF page is in Farsi** when the report is right to left: headings (یافته‌ها، نتیجه‌گیری), labels
+  (بیمار، شناسه، تاریخ انجام), the signature lines and the page numbers. Dates are on the Iranian calendar in
+  Persian digits (2026-12-04 is printed **۱۴۰۵/۰۹/۱۳**). Patient names, IDs and the report number are printed
+  exactly as received.
+- The **left/right check** reads Farsi too: **چپ** and **راست** are compared with the side in the DICOM images.
 
 ---
 
@@ -299,11 +387,16 @@ The report is on the right: **clinical information** (optional), **findings** an
 - **Please fix before signing**: for example an empty impression, a template mark `[[…]]` left in the
   text, a patient name missing, or a report header that does not match the images.
 - **Still to confirm**: things you only need to look at, such as a possible duplicate, the patient name and
-  ID of pictures, or a left/right word that does not match the side recorded in the DICOM images.
+  ID of pictures, or a left/right word (English or Farsi: چپ، راست) that does not match the side recorded in
+  the DICOM images.
 
 **Sign (Ctrl+Shift+S)** shows the patient one last time. After signing:
 
-- The PDF, with your signature and stamp, is saved and **cannot be changed**.
+- The PDF is saved and **cannot be changed**. It is a compact page: your practice at the top, the patient
+  and study in two lines, the report, and at the bottom right your signature with the **stamp printed over
+  it**, your name, registration number and the time of signing.
+
+![A signed report: compact page, the stamp printed over the signature](images/report_page.png)
 - The report is **locked**. To correct it, use **Add addendum…**: the addendum is dated, signed and added
   below the original in a **new PDF version** (v2, v3…). Earlier versions are kept.
 - **Open PDF** opens the newest version.
@@ -364,6 +457,13 @@ Click **Settings** in the left column. Each page shows how things are now, with 
 ![Settings](images/settings_design.png)
 
 - **My profile & stamp**: name, specialty, licence number, practice name, logo, signature and stamp.
+  - **Stamp on reports**: **Made by RadReport** (a rectangular blue ink stamp with your name, specialty and
+    registration number; it changes by itself when you change them), **My stamp image** (a scan or photo of
+    your own stamp) or **No stamp**. The preview shows the stamp your reports will get.
+  - The **signature** is optional. **Remove** takes a signature or stamp picture away again.
+  - When you have both, the stamp is printed over the right half of your signature, like ink on paper.
+
+![My profile: the stamp RadReport makes](images/profile_stamp.png)
 - **Report design**: how the report PDF looks (**Modern**, **Classic** or **Compact**, and a colour), paper size
   and text direction. Signed reports keep the design they were signed with.
   - **How RadReport looks**: **App font** (Inter or Windows), **Text size** (Normal, Large, Larger), and
@@ -410,6 +510,8 @@ Everything stays on your computer, in `%APPDATA%\RadReport`:
 - `store\`: received images (read-only)
 - `reports\`: signed PDFs, by year and month
 - `logs\audit.jsonl`: a tamper-evident record of opening, signing and sending (no patient names)
+- `prepared\`: studies made ready to open quickly (at most 4 GB; the oldest go first; safe to delete,
+  RadReport prepares them again)
 
 **Back this folder up regularly**, for example every week to an external drive.
 
@@ -443,6 +545,26 @@ Check that **Take studies from Downloads** is on (**Settings → Receiving studi
 it was turned on are taken. Pictures-only downloads wait under **Review** above the worklist. Files RadReport
 could not use are listed under **Files that were not imported…**.
 
+**How do I delete a study?**
+Right-click it → **Remove from worklist…**. It moves to **Removed**, where you can restore it. RadReport never
+deletes received images (chapter 6).
+
+**What are the "Sample" studies? Are they real patients?**
+They are real scans from public research collections (a chest CT from The Cancer Imaging Archive, LIDC-IDRI,
+CC BY 3.0; a brain MRI from OpenNeuro's NIMH Healthy Research Volunteer Dataset, CC0), anonymised by those
+collections and renamed SAMPLE. Please do not try to identify the people who took part. They come with
+RadReport and are added only when you ask, are labelled **Sample** in the worklist, and are never sent anywhere. Remove them with right-click →
+**Remove from worklist…**. The credits are in **Settings → Licence → About RadReport**.
+
+**Where are the sample studies? Can I open them again later?**
+Any time: click **Sample studies** in the left column (or **Open the sample studies** at the top of **Help**) and
+choose **Open the sample Chest CT** or **Open the sample Brain MRI**: it opens at once. RadReport adds them if they
+are not there yet and brings them back if you removed them. **Show both in the worklist** selects them there.
+
+**A downloaded study shows "Choose clinic…" although the clinic is set up.**
+Downloads carry no sender address. Choose the clinic once: RadReport learns the name in the images and
+recognises the next studies from that clinic by itself (chapter 4). Pictures (JPEG/PNG) always need a choice.
+
 **A RAR file cannot be opened.**
 RadReport says why: password-protected, part of a split archive, or incomplete. On Windows 10, extract the RAR
 with WinRAR and use **Import…** on the folder.
@@ -469,4 +591,19 @@ page.
 **Settings → Report design → Text size**: Normal, Large or Larger.
 
 **Where do I get help?**
-Email **Kazim.radfar7@gmail.com** or WhatsApp **@KRadfar**.
+Press **Contact us** in the left column (chapter 17).
+
+---
+
+## 17. Contact us
+
+The author of RadReport, **Kazim Radfar**, is happy to help: with setting up your email, a study that does not
+arrive, the report page, a licence, or anything else.
+
+- **In RadReport**: **Contact us** in the left column, or the **Contact us** button at the top of **Help**.
+  **Write an email** opens a new email to the author in your own mailbox; **WhatsApp** opens a chat.
+- **Email**: **Kazim.radfar7@gmail.com**
+- **WhatsApp**: **@KRadfar**
+- **Download page**: https://github.com/kazimradfar/RadReport
+
+Please never send patient images or names: describe what you were doing and what happened.
