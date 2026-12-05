@@ -626,6 +626,13 @@ page.
 **The text is too small or too large.**
 **Settings → Report design → Text size**: Normal, Large or Larger.
 
+**How do I get a new version?**
+When your computer is online, RadReport looks once a day whether a new version is out. If there is one, an
+**Update available** button appears at the top right: it opens the download page. Download and install the new
+version over the old one (on a Mac: drag it onto Applications and choose **Replace**). Your studies, reports,
+settings and licence stay. RadReport never updates by itself, and it only asks the download page for its newest
+version number. To turn this off: **Settings → Licence**.
+
 **Where do I get help?**
 Press **Contact us** in the left column (chapter 17).
 
