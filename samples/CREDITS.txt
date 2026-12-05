@@ -1,0 +1,27 @@
+RadReport sample studies
+========================
+
+These two studies let you try RadReport. They are real, anonymised scans from public research collections,
+shared under open licences. They are NOT patients of yours: please do not try to identify the people
+who took part, and keep this credit with the images if you share them.
+
+1. Chest CT ("SAMPLE CT CHEST")
+   Source: The Cancer Imaging Archive (TCIA), LIDC-IDRI collection, subject LIDC-IDRI-0001.
+   Licence: Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/)
+   and the TCIA Data Usage Policy: https://www.cancerimagingarchive.net/data-usage-policies-and-restrictions/
+   Data citation: Armato III, S. G., McLennan, G., Bidaut, L., McNitt-Gray, M. F., Meyer, C. R., Reeves, A. P.,
+   et al. (2015). Data From LIDC-IDRI. The Cancer Imaging Archive. https://doi.org/10.7937/K9/TCIA.2015.LO9QL9SX
+   TCIA: Clark K, Vendt B, Smith K, et al. The Cancer Imaging Archive (TCIA): Maintaining and Operating a Public
+   Information Repository. Journal of Digital Imaging 26(6), 1045-1057 (2013).
+   Changes: identifying fields replaced by "SAMPLE", new identifiers, only technical fields kept, lossless
+   compression. The pixel values are unchanged.
+
+2. Brain MRI, T2 ("SAMPLE MRI BRAIN")
+   Source: OpenNeuro, The NIMH Healthy Research Volunteer Dataset (ds005752), sub-ON01016, T2 CUBE.
+   Licence: CC0 (public domain dedication). The face was removed by the dataset's authors.
+   Acknowledgement: Nugent, A. C., Thomas, A. G., Mahoney, M., et al. (2022). The NIMH intramural healthy
+   volunteer dataset: A comprehensive MEG, MRI, and behavioral resource. Scientific Data, 9, 518.
+   https://doi.org/10.1038/s41597-022-01623-9 (OpenNeuro doi:10.18112/openneuro.ds005752.v2.1.0)
+   Changes: resampled from 1 mm 3D to 2 mm axial slices and stored as DICOM with "SAMPLE" identities.
+
+RadReport is a reporting tool, not a certified medical device. These images are for trying the program only.
