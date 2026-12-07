@@ -1,5 +1,7 @@
 # RadReport
 
+**Download page: https://kazimradfar.github.io/RadReport**
+
 **Report radiology studies that arrive by email: from images to a signed PDF back at the clinic.**
 
 RadReport is a Windows program for radiologists who receive studies by email (DICOM, JPEG, PNG, ZIP, RAR,
@@ -79,7 +81,6 @@ you can compare with the downloaded file: in PowerShell, `Get-FileHash RadReport
   request for you (with your computer's code) and opens it in your email or WhatsApp.
 - Email: **Kazim.radfar7@gmail.com**
 - WhatsApp: **@KRadfar** ([wa.me/KRadfar](https://wa.me/KRadfar))
-- Telegram: **@KazimRadfar**
 - Pay online, or in person to someone the author introduces. Your licence key arrives by email or WhatsApp;
   paste it under **Settings → Licence → Enter licence key…**.
 
