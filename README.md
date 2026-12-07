@@ -79,6 +79,7 @@ you can compare with the downloaded file: in PowerShell, `Get-FileHash RadReport
   request for you (with your computer's code) and opens it in your email or WhatsApp.
 - Email: **Kazim.radfar7@gmail.com**
 - WhatsApp: **@KRadfar** ([wa.me/KRadfar](https://wa.me/KRadfar))
+- Telegram: **@KazimRadfar**
 - Pay online, or in person to someone the author introduces. Your licence key arrives by email or WhatsApp;
   paste it under **Settings → Licence → Enter licence key…**.
 
